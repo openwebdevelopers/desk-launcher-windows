@@ -7,12 +7,12 @@ Lanzador de accesos para el escritorio de Windows. Coloca carpetas flotantes sob
 
 ## Descarga
 
-Última versión: **[1.1.0](https://github.com/openwebdevelopers/desk-launcher-windows/releases/tag/v1.1.0)** (versión estable).
+Última versión: **[1.1.1](https://github.com/openwebdevelopers/desk-launcher-windows/releases/tag/v1.1.1)** (versión estable).
 
 | Archivo | Descripción |
 |---|---|
-| [`DeskLauncher-1.1.0-win-x64.zip`](https://github.com/openwebdevelopers/desk-launcher-windows/releases/download/v1.1.0/DeskLauncher-1.1.0-win-x64.zip) | Recomendado. Un solo `.exe`, no requiere instalar nada: descomprime y ejecuta. |
-| [`DeskLauncher-1.1.0-win-x64-requiere-dotnet10.zip`](https://github.com/openwebdevelopers/desk-launcher-windows/releases/download/v1.1.0/DeskLauncher-1.1.0-win-x64-requiere-dotnet10.zip) | Versión liviana (0,3 MB); requiere el [runtime .NET 10 Desktop](https://dotnet.microsoft.com/download/dotnet/10.0). |
+| [`DeskLauncher-1.1.1-win-x64.zip`](https://github.com/openwebdevelopers/desk-launcher-windows/releases/download/v1.1.1/DeskLauncher-1.1.1-win-x64.zip) | Recomendado. Un solo `.exe`, no requiere instalar nada: descomprime y ejecuta. |
+| [`DeskLauncher-1.1.1-win-x64-requiere-dotnet10.zip`](https://github.com/openwebdevelopers/desk-launcher-windows/releases/download/v1.1.1/DeskLauncher-1.1.1-win-x64-requiere-dotnet10.zip) | Versión liviana (0,3 MB); requiere el [runtime .NET 10 Desktop](https://dotnet.microsoft.com/download/dotnet/10.0). |
 
 Windows 10/11 de 64 bits. El ejecutable no está firmado, por lo que SmartScreen puede mostrar una advertencia. Todas las versiones están en [Releases](https://github.com/openwebdevelopers/desk-launcher-windows/releases).
 

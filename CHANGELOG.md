@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.1.1
+
+### Mejorado
+- **Menor consumo de memoria.** En reposo, DeskLauncher devuelve a Windows la memoria que no usa (compacta el heap y recorta el working set poco después de arrancar y cada 2 minutos), con ajustes del recolector de basura (sin GC en segundo plano, modo de conservar memoria). En una prueba pasó de unos 261 MB a unos 21 MB de memoria física en reposo.
+- La consulta a la barra de tareas para ubicar los iconos se reutiliza durante 1,5 s en lugar de repetirse cada 500 ms.
+
 ## 1.1.0
 
 ### Nuevo

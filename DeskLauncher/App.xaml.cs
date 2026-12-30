@@ -36,6 +36,7 @@ public partial class App : Application
         BuildDocks();
         BuildTray();
         AutoStartService.Set(AppState.Global.StartOnLogin);
+        MemoryTrimmer.Start();
 
         // DESKLAUNCHER_OPEN=<folder name>: open that folder's panel after startup (demos, screenshots).
         if (Environment.GetEnvironmentVariable("DESKLAUNCHER_OPEN") is { Length: > 0 } open)

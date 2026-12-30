@@ -24,6 +24,26 @@ public static class TaskbarLocator
     /// <summary>Right edge (physical pixels) of the rightmost Start / Task View / Search / app button.</summary>
     public static bool TryGetButtonsRight(out int right)
     {
+        // The UI Automation tree walk is costly (it allocates a COM wrapper per taskbar element), so
+        // reuse the last answer for a short while; buttons only move when apps open or close.
+        if (Environment.TickCount64 - _lastTick < CacheMs)
+        {
+            right = _lastRight;
+            return _lastOk;
+        }
+        _lastOk = Query(out _lastRight);
+        _lastTick = Environment.TickCount64;
+        right = _lastRight;
+        return _lastOk;
+    }
+
+    const int CacheMs = 1500;
+    static long _lastTick = long.MinValue / 2;
+    static int _lastRight;
+    static bool _lastOk;
+
+    static bool Query(out int right)
+    {
         right = 0;
         try
         {
